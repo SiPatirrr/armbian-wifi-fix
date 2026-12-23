@@ -1,4 +1,10 @@
-taro di file config seperti:
+Cara Pakai:
+1. Gunakan Command ini.
+```bash
+sudo nano /var/spool/cron/crontabs/root
+```
+
+2. Lalu edit seperti contoh: (pastikan path file sh sesuai).
 ```sh
 # Edit this file to introduce tasks to be run by cron.
 #
@@ -25,3 +31,5 @@ taro di file config seperti:
 # m h  dom mon dow   command
 */2 * * * * /usr/local/bin/auto-ping.sh
 ```
+
+3. Selesai
